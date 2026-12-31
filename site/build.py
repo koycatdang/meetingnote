@@ -28,7 +28,7 @@ def waves():
 def page(lang, name, title, desc, top, body):
     t, up = T[lang], "" if lang == "vi" else "../"
     file = "" if name == "index" else name + ".html"; other = ("en/" + file if lang == "vi" else "../" + file) or "./"
-    nav = f'''<nav><a class="home" href="./">{LOGO}MeetingNote</a><a href="./#install">{t["n_install"]}</a><a href="./#tech">{t["n_tech"]}</a><a href="privacy.html">{t["n_privacy"]}</a><a href="{other}" lang="{t["o"]}" hreflang="{t["o"]}">{t["other"]}</a></nav>'''
+    nav = f'''<nav><a class="home" href="./">{LOGO}MeetingNote</a><a href="./#install">{t["n_install"]}</a><a href="./#tech">{t["n_tech"]}</a><a href="privacy.html">{t["n_privacy"]}</a><a href="{GH}">GitHub</a><a href="{other}" lang="{t["o"]}" hreflang="{t["o"]}">{t["other"]}</a></nav>'''
     draft = "" if FINAL else f'<div class="draft">{t["draft"]}</div>'
     html = f'''<!DOCTYPE html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -47,7 +47,7 @@ def wave(seed, on):
 (OUT / "style.css").write_text((D / "style.css").read_text()); (OUT / ".nojekyll").write_text("")
 for lang, t in T.items():
     up = "" if lang == "vi" else "../"
-    top = f'''<header class="hero">{waves()}<div class="in">@NAV<div class="lead"><div class="txt"><h1>{t["h1"]}</h1><p>{t["lead"]}</p><a class="btn" href="{GH}/releases/latest">{t["get"]}</a><small>{t["need"]}</small></div><div class="mark">{LOGO}</div></div>
+    top = f'''<header class="hero">{waves()}<div class="in">@NAV<div class="lead"><div class="txt"><h1>{t["h1"]}</h1><p>{t["lead"]}</p><a class="btn" href="{GH}/releases/latest">{t["get"]}</a><a class="btn ghost" href="{GH}">{t["src"]}</a><small>{t["need"]}</small></div><div class="mark">{LOGO}</div></div>
 <div class="shot"><img src="{up}{v(f"app-{lang}.png")}" width="1160" height="680" alt="{t["alt"]}"></div></div></header>'''
     me = lambda i: i % 36 < 15; them = lambda i: i % 36 > 17
     body = f'''<main><section class="band" style="padding-top:0"><div class="in"><p class="cap">{t["cap"]}</p></div></section>

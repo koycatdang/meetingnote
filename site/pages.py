@@ -158,3 +158,8 @@ T["en"].update(n_tech="Technology", h_tech="What is inside MeetingNote",
          ("Recording and interface","Written in Swift, SwiftUI and Core Audio. The transcription engine is written in Rust."),
          ("Updates",f'<a href="{SP}">Sparkle</a> 2.11.2. Every update is signed, and the app refuses altered files.')],
   marks="Claude, Anthropic, macOS, Swift and other names belong to their owners, who neither sponsor nor are affiliated with MeetingNote.")
+
+for l, src, lead in (("vi", "Mã nguồn trên GitHub", "MeetingNote là phần mềm nguồn mở theo giấy phép Apache 2.0. Bạn có thể xem mã, báo lỗi hoặc tự làm bản riêng trên <a href=\"{}\">GitHub</a>. "),
+                     ("en", "Source on GitHub", "MeetingNote is open source under the Apache 2.0 licence. Read the code, report a problem or build your own version on <a href=\"{}\">GitHub</a>. ")):
+    T[l]["src"] = src
+    T[l]["tech_lead"] = lead.format("https://github.com/koycatdang/meetingnote") + T[l]["tech_lead"]
