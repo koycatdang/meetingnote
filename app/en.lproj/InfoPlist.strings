@@ -1,0 +1,2 @@
+"NSMicrophoneUsageDescription" = "Records your voice to transcribe the meeting on this Mac.";
+"NSAudioCaptureUsageDescription" = "Records the sound of Teams, Zoom or Meet to transcribe the others on this Mac.";

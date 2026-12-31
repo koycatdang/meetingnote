@@ -1,0 +1,10 @@
+.DS_Store
+/MeetingNote.app/
+/build/
+/vendor/tinyasr/target/
+# large; their checksums are in models.sha256
+/models/
+/dist/
+__pycache__/
+site/public/*.html
+site/public/en/

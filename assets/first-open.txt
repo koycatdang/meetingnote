@@ -1,0 +1,11 @@
+CÀI MEETINGNOTE
+
+1. Kéo MeetingNote vào thư mục Applications.
+2. Mở MeetingNote từ Applications. Lần đầu, macOS báo không xác minh được nhà phát triển: chọn Xong (Done).
+3. Vào Cài đặt hệ thống → Quyền riêng tư & Bảo mật, kéo xuống phần Bảo mật, bấm "Vẫn mở" (Open Anyway) cạnh
+   MeetingNote, rồi xác nhận bằng mật khẩu của máy.
+
+Vì sao có bước này: MeetingNote chưa được Apple công chứng. Chỉ làm bước 3 nếu bạn tải app từ trang phát hành chính thức
+và mã SHA-256 của file DMG khớp với mã trên trang đó.
+
+Cần máy Mac dùng chip Apple và macOS 15 trở lên. Các bản cập nhật sau này không cần làm lại các bước trên.
