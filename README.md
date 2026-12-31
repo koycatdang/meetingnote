@@ -7,7 +7,7 @@ Ghi cuộc họp trên máy Mac và chép lời tiếng Việt, Anh, Tây Ban Nh
 - Ghi micro của bạn và âm thanh máy đang phát (Teams, Zoom, Meet), chép thành hai phần: Tôi và Người khác.
 - Ghi âm và lời thoại nằm trong thư mục `MeetingNotes` trên máy. Chép lời không cần mạng.
 - Tìm trong mọi cuộc họp, nghe lại từng câu, sửa chữ, xuất Word và PDF.
-- Tóm tắt và dịch là tuỳ chọn, cần Claude Code của bạn. Chỉ khi bạn đồng ý, lời thoại mới được gửi tới Anthropic.
+- Tóm tắt và dịch là tuỳ chọn. Tóm tắt cần Claude Code của bạn; dịch dùng Claude hoặc bộ dịch của macOS, chạy ngay trên máy. Chỉ khi bạn đồng ý dùng Claude, lời thoại mới được gửi tới Anthropic.
 
 ## Mở lần đầu
 
@@ -36,7 +36,7 @@ Records meetings on a Mac and transcribes Vietnamese, English and Spanish on the
 - Records your microphone and what the Mac plays (Teams, Zoom, Meet) as two parts: Me and Others.
 - Audio and transcripts stay in the `MeetingNotes` folder. Transcription works offline.
 - Search all meetings, replay any line, correct text, export to Word and PDF.
-- Summary and translation are optional and use your own Claude Code. Text goes to Anthropic only after you agree.
+- Summary and translation are optional. Summaries use your own Claude Code; translation uses Claude or macOS itself, on your Mac. Text goes to Anthropic only after you agree to use Claude.
 
 **First launch.** The app is not notarized by Apple, so macOS blocks it once. Drag it to Applications and open it there, then go
 to System Settings → Privacy & Security → Security and press **Open Anyway**. Do this only for a file from this page whose
